@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界忙什麼 Podcast</title>
+<meta name="description" content="世界忙什麼 The World in 5 Mins：在地球上點開每一個故事。">
+<link rel="icon" href="./logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<canvas id="globe" aria-label="世界地圖，每個圖釘是一集節目"></canvas>
+<aside class="panel" id="panel">
+  <header class="brand">
+    <img src="./logo.jpg" alt="世界忙什麼 logo" width="64" height="64">
+    <div><h1>世界忙什麼</h1><p class="en">THE WORLD IN 5 MINS</p></div>
+    <button class="themebtn" id="theme" type="button">☀︎</button>
+  </header>
+  <p class="tag">台灣媒體沒講的國際新聞，五到十五分鐘講清楚。轉動地球，點開每一個故事。</p>
+  <div class="stats" id="stats"></div>
+  <div class="badges" id="listen"></div>
+  <div class="links"><a href="https://5min.firstory.cc" target="_blank" rel="noopener">Firstory</a> · <a href="https://instagram.com/busyworldpod" target="_blank" rel="noopener">@busyworldpod</a></div>
+  <div class="listhead"><h2 id="listTitle">最新單集</h2><button class="link" id="showAll" hidden>← 全部</button></div>
+  <input id="search" type="search" placeholder="搜尋標題或國家…" autocomplete="off">
+  <ol class="eps" id="eps"></ol>
+</aside>
+<div class="topics" id="topics" aria-label="不在單一國家的故事"></div>
+<div class="tip" id="tip" hidden></div>
+<button class="spot" id="spot" type="button"></button>
+<div class="coll" id="coll" hidden></div>
+<section class="detail" id="detail" hidden aria-live="polite"></section>
+<div class="hint" id="hint">拖曳轉動地球 · 滑過圖釘看故事 · 上方是全球與科技</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

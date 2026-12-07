@@ -1,0 +1,25 @@
+{
+  "name": "busyworld-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "add-episode": "node scripts/add-episode.mjs",
+    "export-video": "node scripts/export-video.mjs",
+    "import-feed": "node scripts/import-feed.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5",
+    "three": "0.170.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "gray-matter": "4.0.3",
+    "playwright": "^1.63.0",
+    "vite": "5.4.11"
+  }
+}

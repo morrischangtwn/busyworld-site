@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+
+# videos stay on the Mac only
+*.mp4
+*.mov
+*.webm
