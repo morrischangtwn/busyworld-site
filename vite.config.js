@@ -18,7 +18,9 @@ function episodesPlugin() {
       cover: has(data.cover) ? `episodes/${slug}/${data.cover}` : null,
       animation: has(data.animation) ? `episodes/${slug}/${data.animation}` : null
     };
-  }).filter(e => e.status !== 'draft').sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  }).filter(e => e.status !== 'draft' && (e.audio || e.source === 'notion')).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  // An episode with no audio is not on Firstory yet, so it stays hidden until the daily import fills in its audio.
+  // (Old episodes imported from Notion have no audio but are already published.)
   return {
     name: 'episodes',
     resolveId: i => (i === id ? rid : null),
