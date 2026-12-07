@@ -5,7 +5,7 @@ country: US
 episode: "345"
 status: published
 length: "15 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmegqjrco06d501smcp64facs/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmegqjrco06d601smhr08brun.mp3?v=1796051445509"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmegqjrco06d501smcp64facs/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmegqjrco06d601smhr08brun.mp3?v=1796553440279"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmegqjrco06d501smcp64facs"

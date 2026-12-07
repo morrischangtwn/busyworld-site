@@ -5,7 +5,7 @@ country: US
 episode: "402"
 status: published
 length: "16 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmv7pjrg90dym01wxhieve2in/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmv7pjrg90dyn01wxdrjm4zgn.mp3?v=1794478623577"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmv7pjrg90dym01wxhieve2in/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmv7pjrg90dyn01wxdrjm4zgn.mp3?v=1796466741045"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmv7pjrg90dym01wxhieve2in"

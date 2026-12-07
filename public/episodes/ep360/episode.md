@@ -5,7 +5,7 @@ country: IT
 episode: "360"
 status: published
 length: "15 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmifoxda200rq0115c0tifqjl/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmifoxda300rr01152lkr0999.mp3?v=1795255733454"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmifoxda200rq0115c0tifqjl/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmifoxda300rr01152lkr0999.mp3?v=1796551678537"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmifoxda200rq0115c0tifqjl"

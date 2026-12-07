@@ -5,7 +5,7 @@ country: US
 episode: "359"
 status: published
 length: "15 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmifnqxll00sz01zu2xyc0dht/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmifnqxll00t001zu4jt3c0bo.mp3?v=1795255777525"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmifnqxll00sz01zu2xyc0dht/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmifnqxll00t001zu4jt3c0bo.mp3?v=1796551976771"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmifnqxll00sz01zu2xyc0dht"
