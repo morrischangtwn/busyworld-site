@@ -5,7 +5,7 @@ country: US
 episode: "343"
 status: published
 length: "39 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmcd2wdl2036101xehpo337q0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmcd2wdl2036201xe2h7174zn.mp3?v=1796051445956"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmcd2wdl2036101xehpo337q0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmcd2wdl2036201xe2h7174zn.mp3?v=1796639380716"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmcd2wdl2036101xehpo337q0"
