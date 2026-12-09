@@ -5,7 +5,7 @@ country: TW
 episode: "337"
 status: published
 length: "15 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbepdybr0tex01x231ohdud0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbepdybs0tey01x2dfsy98kr.mp3?v=1796051444684"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbepdybr0tex01x231ohdud0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbepdybs0tey01x2dfsy98kr.mp3?v=1796724906384"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmbepdybr0tex01x231ohdud0"

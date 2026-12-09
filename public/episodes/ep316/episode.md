@@ -5,7 +5,7 @@ country: TW
 episode: "316"
 status: published
 length: "18 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm7ofp2d5000301r64d4qe91w/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm7ofp2d5000401r63fa1fji0.mp3?v=1796051444028"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm7ofp2d5000301r64d4qe91w/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm7ofp2d5000401r63fa1fji0.mp3?v=1796726034080"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm7ofp2d5000301r64d4qe91w"

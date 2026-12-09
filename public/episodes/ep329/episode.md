@@ -5,7 +5,7 @@ country: TECH
 episode: "329"
 status: published
 length: "16 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmakqz1fr02uh01ww0zphgtbx/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmakqz1fr02ui01ww9ws83wqb.mp3?v=1796051444178"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmakqz1fr02uh01ww0zphgtbx/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmakqz1fr02ui01ww9ws83wqb.mp3?v=1796725949891"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmakqz1fr02uh01ww0zphgtbx"
