@@ -5,7 +5,7 @@ country: TECH
 episode: "295"
 status: published
 length: "39 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm2u4itv005qm01xq7z38h6ut/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm2u4itv005qn01xq3fxe87km.mp3?v=1772377394711"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm2u4itv005qm01xq7z38h6ut/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm2u4itv005qn01xq3fxe87km.mp3?v=1796985630502"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm2u4itv005qm01xq7z38h6ut"

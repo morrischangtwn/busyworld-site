@@ -5,7 +5,7 @@ country: TECH
 episode: "315"
 status: published
 length: "46 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm7ipxuab000o01x68y902k1e/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm7ipxuab000p01x68lqpahjp.mp3?v=1796051444618"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm7ipxuab000o01x68y902k1e/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm7ipxuab000p01x68lqpahjp.mp3?v=1796899481393"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm7ipxuab000o01x68y902k1e"
