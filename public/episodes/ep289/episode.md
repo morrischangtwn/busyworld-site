@@ -5,7 +5,7 @@ country: WORLD
 episode: "289"
 status: published
 length: "18 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm1hhqbto01t701yp4vnj837i/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm1hhqbtp01t801yp7l0jgwaz.mp3?v=1772290921810"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm1hhqbto01t701yp4vnj837i/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm1hhqbtp01t801yp7l0jgwaz.mp3?v=1797071841862"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm1hhqbto01t701yp4vnj837i"

@@ -5,7 +5,7 @@ country: US
 episode: "292"
 status: published
 length: "12 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm1y6g3hv000g01vnfnc3djkl/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm1y6g3hv000h01vna2z08l8x.mp3?v=1773112328800"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm1y6g3hv000g01vnfnc3djkl/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm1y6g3hv000h01vna2z08l8x.mp3?v=1797070327297"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm1y6g3hv000g01vnfnc3djkl"

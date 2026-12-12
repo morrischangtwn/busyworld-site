@@ -5,7 +5,7 @@ country: IL
 episode: "288"
 status: published
 length: "16 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm165pn7b0n1e01v1cy813pw0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm165pn7b0n1f01v13mr97g97.mp3?v=1772204512409"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm165pn7b0n1e01v1cy813pw0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm165pn7b0n1f01v13mr97g97.mp3?v=1797071862730"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm165pn7b0n1e01v1cy813pw0"

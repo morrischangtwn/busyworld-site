@@ -5,7 +5,7 @@ country: WORLD
 episode: "285"
 status: published
 length: "10 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm0xg4gd0024w01uy40tycfwp/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm0xg4gd0024x01uy6ibw92sk.mp3?v=1772377393898"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm0xg4gd0024w01uy40tycfwp/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm0xg4gd0024x01uy6ibw92sk.mp3?v=1797071956498"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm0xg4gd0024w01uy40tycfwp"
