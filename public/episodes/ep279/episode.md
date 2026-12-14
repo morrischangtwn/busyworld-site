@@ -5,7 +5,7 @@ country: US
 episode: "279"
 status: published
 length: "19 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzaz9dom09j501x4frpa4fye/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzaz9don09j601x4584r9knb.mp3?v=1772377394036"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzaz9dom09j501x4frpa4fye/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzaz9don09j601x4584r9knb.mp3?v=1797158640774"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/clzaz9dom09j501x4frpa4fye"

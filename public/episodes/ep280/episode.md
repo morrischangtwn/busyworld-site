@@ -5,7 +5,7 @@ country: TECH
 episode: "280"
 status: published
 length: "13 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzk8284d003401tkewrt8o69/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzk8284d003501tk5oznb08w.mp3?v=1772377393972"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzk8284d003401tkewrt8o69/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzk8284d003501tk5oznb08w.mp3?v=1797158593992"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/clzk8284d003401tkewrt8o69"
