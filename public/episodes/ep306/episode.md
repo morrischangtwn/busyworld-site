@@ -5,7 +5,7 @@ country: WORLD
 episode: "306"
 status: published
 length: "49 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm50phjfn0n7q01z61vdv54w0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm50phjfn0n7r01z6b3qrcdf6.mp3?v=1796035332742"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm50phjfn0n7q01z61vdv54w0/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm50phjfn0n7r01z6b3qrcdf6.mp3?v=1797174309982"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm50phjfn0n7q01z61vdv54w0"

@@ -5,7 +5,7 @@ country: BE
 episode: "324"
 status: published
 length: "11 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm984vay204qh01ydbmtndc8n/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm984vay204qi01ydb5j3bw1p.mp3?v=1795776417144"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm984vay204qh01ydbmtndc8n/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm984vay204qi01ydb5j3bw1p.mp3?v=1797174309212"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm984vay204qh01ydbmtndc8n"

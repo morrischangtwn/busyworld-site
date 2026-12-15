@@ -5,7 +5,7 @@ country: EU
 episode: "281"
 status: published
 length: "14 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzqoyh3a06o701x88nq78808/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzqoyh3a06o801x84re7b24g.mp3?v=1797158558030"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/clzqoyh3a06o701x88nq78808/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fclzqoyh3a06o801x84re7b24g.mp3?v=1797174308973"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/clzqoyh3a06o701x88nq78808"

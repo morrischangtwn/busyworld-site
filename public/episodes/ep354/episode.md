@@ -5,7 +5,7 @@ country: US
 episode: "354"
 status: published
 length: "10 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmgetj11u001501vvbg780rxy/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmgetj11u001601vv8l5d4667.mp3?v=1795257504430"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmgetj11u001501vvbg780rxy/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmgetj11u001601vv8l5d4667.mp3?v=1797174309553"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmgetj11u001501vvbg780rxy"

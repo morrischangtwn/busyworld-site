@@ -5,7 +5,7 @@ country: US
 episode: "396"
 status: published
 length: "26 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmrqxg45h081b01tj8uiue8se/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmrqxg45i081c01tj40gxd7r6.mp3?v=1794565291586"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmrqxg45h081b01tj8uiue8se/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmrqxg45i081c01tj40gxd7r6.mp3?v=1797174310270"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmrqxg45h081b01tj8uiue8se"

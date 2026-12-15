@@ -5,7 +5,7 @@ country: TW
 episode: "386"
 status: published
 length: "13 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmophrw650arc01wv8kbzaaos/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmophrw650ard01wvflzq9khn.mp3?v=1796380103667"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmophrw650arc01wv8kbzaaos/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmophrw650ard01wvflzq9khn.mp3?v=1797174309871"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmophrw650arc01wv8kbzaaos"

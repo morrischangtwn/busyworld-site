@@ -5,7 +5,7 @@ country: GB
 episode: "301"
 status: published
 length: "18 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm40gu3ww01y001rpdzic079t/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm40gu3ww01y101rpgxy7d8l5.mp3?v=1796035457753"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm40gu3ww01y001rpdzic079t/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm40gu3ww01y101rpgxy7d8l5.mp3?v=1797174309217"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm40gu3ww01y001rpdzic079t"

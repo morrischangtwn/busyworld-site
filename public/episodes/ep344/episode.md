@@ -5,7 +5,7 @@ country: CA
 episode: "344"
 status: published
 length: "11 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmegqgp890a1j01y4ep252j6h/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmegqgp890a1k01y47hqy7gna.mp3?v=1795516627214"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmegqgp890a1j01y4ep252j6h/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmegqgp890a1k01y47hqy7gna.mp3?v=1797174309471"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmegqgp890a1j01y4ep252j6h"

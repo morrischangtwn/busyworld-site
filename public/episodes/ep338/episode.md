@@ -5,7 +5,7 @@ country: US
 episode: "338"
 status: published
 length: "11 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbq52i8r2eb801zegoxbd4hh/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbq52i8r2eb901ze81qxf0vf.mp3?v=1795603565549"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbq52i8r2eb801zegoxbd4hh/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbq52i8r2eb901ze81qxf0vf.mp3?v=1797174309343"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmbq52i8r2eb801zegoxbd4hh"

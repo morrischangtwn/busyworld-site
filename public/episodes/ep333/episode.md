@@ -5,7 +5,7 @@ country: WORLD
 episode: "333"
 status: published
 length: "43 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmb647uwd0pw701xw8xmwadoe/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmb647uwd0pw801xwh14x1zdn.mp3?v=1795690532889"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmb647uwd0pw701xw8xmwadoe/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmb647uwd0pw801xwh14x1zdn.mp3?v=1797174310249"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmb647uwd0pw701xw8xmwadoe"

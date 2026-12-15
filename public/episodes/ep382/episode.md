@@ -5,7 +5,7 @@ country: WORLD
 episode: "382"
 status: published
 length: "14 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmnwusfoy0k8p01tsaguu5r9m/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmnwusfoy0k8q01tsaidgg61p.mp3?v=1794739030704"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmnwusfoy0k8p01tsaguu5r9m/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmnwusfoy0k8q01tsaidgg61p.mp3?v=1797174309856"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmnwusfoy0k8p01tsaguu5r9m"

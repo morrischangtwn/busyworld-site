@@ -5,7 +5,7 @@ country: KR
 episode: "334"
 status: published
 length: "18 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbab24g10gm101xxdfc981yk/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbab24g10gm201xx6v5pc9kg.mp3?v=1795690443041"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmbab24g10gm101xxdfc981yk/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmbab24g10gm201xx6v5pc9kg.mp3?v=1797174309661"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmbab24g10gm101xxdfc981yk"

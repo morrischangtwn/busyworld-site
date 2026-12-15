@@ -5,7 +5,7 @@ country: JP
 episode: "390"
 status: published
 length: "9 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmpcamf2t018p01u43y3c80fy/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmpcamf2t018q01u45vzq41ul.mp3?v=1796380051584"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmpcamf2t018p01u43y3c80fy/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmpcamf2t018q01u45vzq41ul.mp3?v=1797174309872"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmpcamf2t018p01u43y3c80fy"

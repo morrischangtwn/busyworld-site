@@ -5,7 +5,7 @@ country: TW
 episode: "411"
 status: published
 length: "大約 12-14 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmwstxm4w01da01tia2vc5dag/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmwstxm4w01db01ti60bn5pfx.mp3?v=1796120880897"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmwstxm4w01da01tia2vc5dag/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmwstxm4w01db01ti60bn5pfx.mp3?v=1797329695151"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmwstxm4w01da01tia2vc5dag"

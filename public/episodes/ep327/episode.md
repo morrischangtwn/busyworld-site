@@ -5,7 +5,7 @@ country: WORLD
 episode: "327"
 status: published
 length: "50 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm9uzd2sz03bs01w5e1zt0qa7/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm9uzd2sz03bt01w5119u6g0m.mp3?v=1795776421162"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cm9uzd2sz03bs01w5e1zt0qa7/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcm9uzd2sz03bt01w5119u6g0m.mp3?v=1797174310327"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cm9uzd2sz03bs01w5e1zt0qa7"

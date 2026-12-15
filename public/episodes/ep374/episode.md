@@ -5,7 +5,7 @@ country: NL
 episode: "374"
 status: published
 length: "12 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmkuqdd5g02nc01uv7t9xaswg/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmkuqdd5g02nd01uv1xd5hf6q.mp3?v=1794911059650"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmkuqdd5g02nc01uv7t9xaswg/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmkuqdd5g02nd01uv1xd5hf6q.mp3?v=1797174309713"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmkuqdd5g02nc01uv7t9xaswg"
