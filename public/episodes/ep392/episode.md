@@ -5,7 +5,7 @@ country: GB
 episode: "392"
 status: published
 length: "9 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmq5e8e0o02g001zlggxh79i5/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmq5e8e0o02g101zldo5beull.mp3?v=1780934204421"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmq5e8e0o02g001zlggxh79i5/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmq5e8e0o02g101zldo5beull.mp3?v=1798626100789"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmq5e8e0o02g001zlggxh79i5"
