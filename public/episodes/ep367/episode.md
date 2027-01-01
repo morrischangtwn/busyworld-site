@@ -5,7 +5,7 @@ country: DE
 episode: "367"
 status: published
 length: "11 分鐘"
-audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmk1itg31009c01rcdzdh716j/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmk1itg31009d01rc1dynhqop.mp3?v=1796395159409"
+audio: "https://sw.soundon.fm/p/Y3PMZX/m.cdn.firstory.me/track/ckg8d4tdgcghs08751mz294p8/cmk1itg31009c01rcdzdh716j/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckg8d4tdgcghs08751mz294p8%2Fcmk1itg31009d01rc1dynhqop.mp3?v=1798729695779"
 spotify: ""
 apple: ""
 link: "https://open.firstory.fm/story/cmk1itg31009c01rcdzdh716j"
